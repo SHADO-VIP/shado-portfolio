@@ -51,6 +51,18 @@ const projects = {
     problem: "The U.S. midterm results need context about which offices were contested and what the vote means.",
     build: "I developed an Arabic script, produced the narration, and edited footage and graphics into a vertical report."
   },
+  goldReport: {
+    title: "Gold: Sell or Buy?",
+    embed: "https://www.youtube-nocookie.com/embed/D_rtHOw5gS8",
+    watch: "https://www.youtube.com/shorts/D_rtHOw5gS8",
+    portrait: true
+  },
+  uaeUnionDay: {
+    title: "UAE Union Day: 55 Years of Glory",
+    embed: "https://www.youtube-nocookie.com/embed/pJWXMDMsl3g",
+    watch: "https://www.youtube.com/shorts/pJWXMDMsl3g",
+    portrait: true
+  },
   nvidiaReturn: {
     title: "Jensen Huang’s Return to NVIDIA",
     file: "./assets/nvidia-return.mp4",
