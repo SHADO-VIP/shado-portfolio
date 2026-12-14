@@ -30,7 +30,7 @@
     "Selected work · 2026": "أعمال مختارة · ٢٠٢٦",
     "Projects &": "أعمال",
     "stories.": "وحكايات.",
-    "Building AI solutions, creative digital products and visual stories made to be watched.": "حلول ذكاء اصطناعي، ومنتجات رقمية إبداعية، وقصص مرئية تستحق المشاهدة.",
+    "Visual stories worth watching, AI solutions, and creative digital products.": "قصص مرئية تستحق المشاهدة، وحلول ذكاء اصطناعي، ومنتجات رقمية إبداعية.",
     "Visual Work": "الأعمال المرئية",
     "Video reports and explainers": "تقارير فيديو وشروحات مبسّطة",
     "Watch": "شاهد",

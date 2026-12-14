@@ -14,7 +14,7 @@ em{font-weight:400}
 .top,.hero,.about{background:var(--coal);color:var(--linen)}
 .nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:inline-flex;align-items:center;gap:14px;font:400 1.5rem/1 var(--serif);white-space:nowrap}
-.brand-name{color:#fff}
+.brand-name{color:#fff;font-size:1.12em}
 .brand-name span{color:var(--gold)}
 .mark{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:italic 17px/1 var(--serif);color:var(--gold)}
 nav{display:flex;align-items:center;gap:clamp(16px,3vw,42px);font-size:.88rem;color:#ebe7e2}
@@ -210,4 +210,5 @@ html[dir="rtl"] dialog.portrait-dialog .dialog-inner h2{font-size:clamp(21px,3vw
   .logo{gap:7px;font-size:1rem}
   html[dir="rtl"] .logo{font-size:1.1rem}
 }
+
 
