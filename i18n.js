@@ -92,7 +92,8 @@
     "A bilingual tool for examining text, images, and video. It turns submitted content into a structured report with a confidence score, evidence, and verification notes.": "أداة ثنائية اللغة لتحليل النصوص والصور والفيديو، وتحويل المحتوى المُدخل إلى تقرير منظّم يتضمن درجة الثقة والأدلة وملاحظات التحقق.",
     "Try the app": "جرّب التطبيق",
     "Newsroom automation": "أتمتة غرف الأخبار",
-    "A bilingual newsroom workflow for collecting stories, checking claims, and preparing drafts for human editorial review.": "نظام ثنائي اللغة لجمع الأخبار والتحقق من الادعاءات وإعداد المسودات للمراجعة التحريرية البشرية.",
+    "Future Pressroom AI": "فيوتشر برس رووم",
+    "A newsroom system using five AI agents and a supervising AI agent to collect and classify news, support verification, and write drafts for human editorial review, with a publishing platform and mobile app.": "نظام لغرفة الأخبار يجمع الأخبار ويصنّفها، ويدعم التحقق وكتابة المسودات للمراجعة التحريرية البشرية، باستخدام خمسة وكلاء ذكاء اصطناعي ووكيل مشرف، مع منصة للنشر وتطبيق للهاتف.",
     "AI skill · Arabic content strategy": "مهارة ذكاء اصطناعي · استراتيجية محتوى عربي",
     "An AI skill I designed to turn one idea into an Arabic social media campaign, with platform-specific copy, short video scripts, and visual direction.": "مهارة ذكاء اصطناعي صمّمتها لتحويل فكرة واحدة إلى حملة عربية للمنصات الاجتماعية، تشمل منشورات مناسبة لكل منصة ونصوص فيديو قصيرة وتوجيهًا بصريًا.",
     "Applied AI · Creative tools": "ذكاء اصطناعي تطبيقي · أدوات إبداعية",
@@ -101,7 +102,7 @@
     "AI Developer": "مطوّرة ذكاء اصطناعي",
     "I’m a journalist and senior news editor with more than 11 years of experience in political and economic news, multimedia production, and digital publishing. My work spans breaking news and in-depth reporting, from research and verification to editing and publication across digital platforms.": "أنا صحافية ومحررة أخبار أولى، أمتلك خبرة تتجاوز ١١ عامًا في الأخبار السياسية والاقتصادية، وإنتاج الوسائط المتعددة، والنشر الرقمي. يمتد عملي من تغطية الأخبار العاجلة والتقارير المعمّقة إلى البحث والتحقق والتحرير والنشر عبر المنصات الرقمية.",
     "I also produce short video explainers, combining research, scripting, narration, and editing to make complex stories clear, engaging, and accessible.": "أنتج أيضًا تقارير فيديو تفسيرية قصيرة، أجمع فيها بين البحث وكتابة النص والتعليق الصوتي والمونتاج، لتقديم الموضوعات المعقّدة بأسلوب واضح وجذّاب وسهل الفهم.",
-    "Alongside my editorial work, I develop AI-powered tools that support journalism and content production. My projects include a bilingual fact-checking app, an AI prompt generator, and Future Pressroom AI—a newsroom workflow that brings together news collection, classification, verification, and drafting, with human editorial review.": "وإلى جانب عملي التحريري، أطوّر أدوات بالذكاء الاصطناعي تدعم الصحافة وإنتاج المحتوى. تشمل مشاريعي تطبيقًا ثنائي اللغة للتحقق من المعلومات، ومولّدًا لأوامر الذكاء الاصطناعي، ومشروع «فيوتشر برسروم إيه آي» الذي يجمع مراحل جمع الأخبار وتصنيفها والتحقق منها وإعداد المسودات، مع مراجعة تحريرية بشرية.",
+    "Alongside my editorial work, I develop AI-powered tools that support journalism and content production. My projects include a bilingual fact-checking app, an AI prompt generator, and Future Pressroom AI—a newsroom workflow that brings together news collection, classification, verification, and drafting, with human editorial review.": "وإلى جانب عملي التحريري، أطوّر أدوات بالذكاء الاصطناعي تدعم الصحافة وإنتاج المحتوى. تشمل مشاريعي تطبيقًا ثنائي اللغة للتحقق من المعلومات، ومولّدًا لأوامر الذكاء الاصطناعي، ومشروع «فيوتشر برس رووم» الذي يجمع مراحل جمع الأخبار وتصنيفها والتحقق منها وإعداد المسودات، مع مراجعة تحريرية بشرية.",
     "I welcome conversations about career opportunities": "يسعدني تواصلكم لبحث فرص العمل",
     "and collaboration on media and digital projects.": "وآفاق التعاون في المشاريع الإعلامية والرقمية.",
     "LinkedIn ↗": "لينكدإن ↗",
@@ -112,17 +113,17 @@
     "Close project viewer": "إغلاق نافذة العرض",
     "Watch on YouTube": "شاهد على يوتيوب",
     "View on GitHub": "استعرض المشروع على غيت هب",
-    "Future Pressroom AI Mobile App": "تطبيق فيوتشر برسروم للهاتف",
+    "Future Pressroom AI Mobile App": "تطبيق فيوتشر برس رووم للهاتف",
     "The problem": "التحدّي",
     "My role": "دوري في المشروع",
     "video": "فيديو",
     "Try VeriFact AI": "جرّب تطبيق التحقق",
-    "Visit Future Pressroom": "زر غرفة الأخبار",
+    "Visit Future Pressroom": "زر منصة فيوتشر برس رووم",
     "Try Prompt Director": "جرّب مولّد الأوامر",
     "Text, images, and videos can circulate without enough context to assess them.": "قد تنتشر النصوص والصور ومقاطع الفيديو دون سياق كافٍ لتقييمها.",
     "I built a bilingual interface and a Node.js and Express backend that uses Gemini to return structured assessments, confidence scores, evidence summaries, and verification notes.": "طوّرت واجهة ثنائية اللغة وخادمًا باستخدام Node.js وExpress، يعتمد على Gemini لإنتاج تقييمات منظّمة ودرجات ثقة وملخصات للأدلة وملاحظات التحقق.",
-    "Newsrooms need to turn incoming stories into reviewable drafts while maintaining editorial control.": "تحتاج غرف الأخبار إلى تحويل الأخبار الواردة إلى مسودات قابلة للمراجعة، مع الحفاظ على الإشراف التحريري.",
-    "I built a newsroom workflow that collects stories, classifies them, supports verification and drafting, and sends the result for human editorial review.": "طوّرت نظامًا لغرفة الأخبار يجمع الأخبار ويصنّفها، ويدعم التحقق والصياغة، ثم يُحيل النتيجة إلى المراجعة التحريرية البشرية.",
+    "Manually searching multiple sources for news, events, and reports was time-consuming and made it difficult to keep up with developments and gather editorial material.": "كان البحث اليدوي عن الأخبار والأحداث والتقارير عبر مصادر متعددة يستغرق وقتًا وجهدًا، ويصعّب متابعة المستجدات وتجميع المواد التحريرية.",
+    "I developed a newsroom system that collects and classifies news, supports verification, and writes drafts for human editorial review. It uses five AI agents alongside a supervising AI agent that monitors the workflow. The project also includes a platform for publishing news and reports, and a mobile app.": "طوّرت نظامًا لغرفة الأخبار يجمع الأخبار ويصنّفها، ويدعم التحقق منها، ويصوغ المسودات قبل إحالتها إلى المراجعة التحريرية البشرية. يعتمد النظام على خمسة وكلاء ذكاء اصطناعي، إلى جانب وكيل ذكاء اصطناعي مشرف يراقب سير العمل. ويشمل المشروع أيضًا منصة لنشر الأخبار والتقارير وتطبيقًا للهاتف.",
     "A single campaign idea needs different formats, scripts, and messages for different platforms.": "تحتاج فكرة الحملة الواحدة إلى صيغ ونصوص ورسائل متنوعة تناسب المنصات المختلفة.",
     "I designed an Arabic-first AI skill that gathers the goal and audience, develops a campaign angle, and drafts platform-specific content. It can produce a quick set of posts or a fuller campaign with scripts, visual briefs, and a publishing plan.": "صمّمت مهارة ذكاء اصطناعي تعطي الأولوية للعربية، وتجمع هدف الحملة وجمهورها، وتطوّر زاويتها وتصوغ محتوى مناسبًا لكل منصة. تنتج مجموعة سريعة من المنشورات أو حملة متكاملة تشمل النصوص والتصورات البصرية وخطة النشر.",
     "See how Prompt Director transforms simple ideas into structured, production-ready AI prompts through a clean and intuitive workflow.": "اكتشف كيف يحوّل التطبيق الأفكار البسيطة إلى أوامر ذكاء اصطناعي منظّمة وجاهزة للإنتاج، بخطوات واضحة وسهلة.",
@@ -165,8 +166,8 @@
     "Arabic report thumbnail showing an oil barrel and a petrol pump": "غلاف التقرير يظهر برميل نفط ومضخة وقود",
     "Watch the VeriFact AI demo": "شاهد عرض تطبيق التحقق VeriFact AI",
     "VeriFact AI content analysis in the product demo": "تحليل المحتوى في العرض التوضيحي لتطبيق VeriFact AI",
-    "Watch the Future Pressroom AI walkthrough": "شاهد جولة في تطبيق غرفة الأخبار",
-    "Future Pressroom AI walkthrough thumbnail": "غلاف الجولة التعريفية بتطبيق غرفة الأخبار",
+    "Watch the Future Pressroom AI walkthrough": "شاهد عرض فيوتشر برس رووم",
+    "Future Pressroom AI walkthrough thumbnail": "غلاف العرض التعريفي لفيوتشر برس رووم",
     "Watch the FIKRA demo": "شاهد عرض مهارة فكرة",
     "Frame from the FIKRA campaign workflow demo": "لقطة من عرض إعداد الحملات بمهارة فكرة",
     "Watch the Prompt Director demo": "شاهد عرض تطبيق مولّد الأوامر",
@@ -233,6 +234,7 @@
   document.querySelectorAll("a[href^='mailto:'], .tags").forEach(element => element.dir = "ltr");
   setLanguage(language, { persist: false, updateUrl: false });
 })();
+
 
 
 

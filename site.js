@@ -18,8 +18,8 @@ const projects = {
     title: "Future Pressroom AI",
     embed: "https://www.youtube-nocookie.com/embed/MxtuiIOw4XE",
     watch: "https://www.youtube.com/watch?v=MxtuiIOw4XE",
-    problem: "Newsrooms need to turn incoming stories into reviewable drafts while maintaining editorial control.",
-    build: "I built a newsroom workflow that collects stories, classifies them, supports verification and drafting, and sends the result for human editorial review.",
+    problem: "Manually searching multiple sources for news, events, and reports was time-consuming and made it difficult to keep up with developments and gather editorial material.",
+    build: "I developed a newsroom system that collects and classifies news, supports verification, and writes drafts for human editorial review. It uses five AI agents alongside a supervising AI agent that monitors the workflow. The project also includes a platform for publishing news and reports, and a mobile app.",
     repository: "https://github.com/SHADO-VIP/future-pressroom-ai",
     mobileApp: "https://github.com/SHADO-VIP/future-pressroom-app",
     link: "https://www.futurepressroom.com/",
@@ -264,4 +264,5 @@ document.querySelectorAll("[data-cursor]").forEach((card) => {
   });
   card.addEventListener("pointerleave", () => card.classList.remove("is-tracking"));
 });
+
 
