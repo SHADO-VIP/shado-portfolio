@@ -19,10 +19,10 @@
     "Explore my work": "اكتشف أعمالي",
     "About me": "نبذة عني",
     "UAE Flag Day · Short film": "يوم العلم الإماراتي · فيلم قصير",
-    "The Shot We Continue": "لقطة نكمل حكايتها",
-    "The Shot We Continue · UAE Flag Day": "لقطة نكمل حكايتها · يوم العلم الإماراتي",
-    "11+ Years": "أكثر من ١١ عامًا",
-    "Experience in journalism, news editing, and fact-checking.": "خبرة في الصحافة وتحرير الأخبار والتحقق من المعلومات.",
+    "The Shot We Continue": "راية وطن… وحكاية أجيال",
+    "The Shot We Continue · UAE Flag Day": "يوم العلم الإماراتي | راية وطن… وحكاية أجيال",
+    "11+ Years": "أكثر من 11 عامًا",
+    "Journalism experience spanning reporting, interviews with analysts and specialists, news editing, and digital publishing.": "خبرة في العمل الصحافي، من إعداد التقارير وإجراء المقابلات مع المحللين والمختصين إلى تحرير الأخبار والنشر الرقمي.",
     "End-to-End Video": "إنتاج مرئي متكامل",
     "Research, scripting, production, and final edit.": "من البحث وكتابة النص إلى الإنتاج والمونتاج النهائي.",
     "Full-Stack AI": "تطوير تطبيقات الذكاء الاصطناعي",
@@ -131,7 +131,7 @@
     "The U.S. midterm results need context about which offices were contested and what the vote means.": "تحتاج نتائج الانتخابات النصفية الأميركية إلى توضيح المناصب المتنافس عليها ودلالات التصويت.",
     "I developed an Arabic script, produced the narration, and edited footage and graphics into a vertical report.": "أعددت النص العربي والتعليق الصوتي، ودمجت اللقطات والرسوم في تقرير فيديو عمودي.",
     "Music: The Long Dark by Scott Buckley (scottbuckley.com.au), CC BY 4.0.": "الموسيقى: The Long Dark، للمؤلف Scott Buckley ‏(scottbuckley.com.au)، بترخيص CC BY 4.0.",
-    "Watch The Shot We Continue, a UAE Flag Day short film": "شاهد فيلم «لقطة نكمل حكايتها» بمناسبة يوم العلم الإماراتي",
+    "Watch The Shot We Continue, a UAE Flag Day short film": "شاهد فيلم «راية وطن… وحكاية أجيال» بمناسبة يوم العلم الإماراتي",
     "An Emirati grandmother handing a camera to her granddaughter beneath the UAE flag": "جدّة إماراتية تسلّم كاميرا لحفيدتها تحت علم الإمارات",
     "Watch What Arabs Searched for in 2026": "شاهد تقرير ماذا بحث العرب في ٢٠٢٦؟",
     "Arabic cover asking what captivated Arabs in 2026, with a Google search screen and an Arab city skyline": "غلاف تقرير اهتمامات العرب في ٢٠٢٦، مع شاشة بحث غوغل وأفق مدينة عربية",
@@ -233,3 +233,4 @@
   document.querySelectorAll("a[href^='mailto:'], .tags").forEach(element => element.dir = "ltr");
   setLanguage(language, { persist: false, updateUrl: false });
 })();
+
