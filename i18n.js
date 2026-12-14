@@ -37,7 +37,7 @@
     "Watch report": "شاهد التقرير",
     "Watch film": "شاهد الفيلم",
     "Watch demo": "شاهد العرض",
-    "Watch walkthrough": "شاهد جولة في التطبيق",
+    "Tour the newsroom system and platform": "شاهد جولة في نظام غرفة الأخبار والمنصة",
     "Watch ↗": "شاهد ↗",
     "Year in review · Arabic · December 2026": "حصاد العام · بالعربية · ديسمبر ٢٠٢٦",
     "What Arabs Searched for in 2026": "ماذا بحث العرب في ٢٠٢٦؟",
@@ -166,8 +166,8 @@
     "Arabic report thumbnail showing an oil barrel and a petrol pump": "غلاف التقرير يظهر برميل نفط ومضخة وقود",
     "Watch the VeriFact AI demo": "شاهد عرض تطبيق التحقق VeriFact AI",
     "VeriFact AI content analysis in the product demo": "تحليل المحتوى في العرض التوضيحي لتطبيق VeriFact AI",
-    "Watch the Future Pressroom AI walkthrough": "شاهد عرض فيوتشر برس رووم",
-    "Future Pressroom AI walkthrough thumbnail": "غلاف العرض التعريفي لفيوتشر برس رووم",
+    "Watch a tour of the Future Pressroom AI newsroom system and publishing platform": "شاهد جولة في نظام غرفة الأخبار ومنصة النشر بفيوتشر برس رووم",
+    "Future Pressroom AI newsroom system and publishing platform tour thumbnail": "غلاف جولة في نظام غرفة الأخبار ومنصة النشر بفيوتشر برس رووم",
     "Watch the FIKRA demo": "شاهد عرض مهارة فكرة",
     "Frame from the FIKRA campaign workflow demo": "لقطة من عرض إعداد الحملات بمهارة فكرة",
     "Watch the Prompt Director demo": "شاهد عرض تطبيق مولّد الأوامر",
@@ -234,6 +234,7 @@
   document.querySelectorAll("a[href^='mailto:'], .tags").forEach(element => element.dir = "ltr");
   setLanguage(language, { persist: false, updateUrl: false });
 })();
+
 
 
 
