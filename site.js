@@ -137,13 +137,31 @@ const title = document.querySelector("#dialog-title");
 const content = document.querySelector("#dialog-content");
 const closeButton = document.querySelector(".close");
 let opener;
+const dialogTranslations = [];
+const translate = text => window.PortfolioI18n?.t(text) ?? text;
+
+function translatedCopy(node, source, suffix = "", attribute = null) {
+  const binding = { node, source, suffix, attribute };
+  dialogTranslations.push(binding);
+  updateDialogCopy(binding);
+}
+
+function updateDialogCopy({ node, source, suffix, attribute }) {
+  const value = translate(source) + suffix;
+  if (attribute) node.setAttribute(attribute, value);
+  else node.textContent = value;
+}
+
+window.addEventListener("portfolio:languagechange", () => {
+  dialogTranslations.forEach(updateDialogCopy);
+});
 
 function externalLink(url, text, className) {
   const link = document.createElement("a");
   link.href = url;
   link.target = "_blank";
   link.rel = "noopener";
-  link.textContent = text + " ↗";
+  translatedCopy(link, text, " ↗");
   if (className) link.className = className;
   return link;
 }
@@ -152,7 +170,8 @@ function openProject(button) {
   const videoMode = Boolean(button.dataset.video);
   const project = projects[button.dataset.video || button.dataset.case];
   opener = button;
-  title.textContent = project.title;
+  dialogTranslations.length = 0;
+  translatedCopy(title, project.title);
   dialog.classList.toggle("video-dialog", videoMode);
   dialog.classList.toggle("landscape-dialog", videoMode && Boolean(project.landscape));
   dialog.classList.toggle("portrait-dialog", videoMode && Boolean(project.portrait));
@@ -161,7 +180,7 @@ function openProject(button) {
   if (videoMode && project.videoIntro) {
     const intro = document.createElement("p");
     intro.className = "video-intro";
-    intro.textContent = project.videoIntro;
+    translatedCopy(intro, project.videoIntro);
     content.append(intro);
   }
 
@@ -182,7 +201,7 @@ function openProject(button) {
   if (videoMode) {
     const player = document.createElement("iframe");
     player.src = project.embed;
-    player.title = project.title + " video";
+    translatedCopy(player, project.title, "", "title");
     player.allow = "encrypted-media; picture-in-picture";
     player.allowFullscreen = true;
     content.append(player, externalLink(project.watch, "Watch on YouTube", "player-link"));
@@ -192,8 +211,10 @@ function openProject(button) {
     for (const [label, text] of [["The problem", project.problem], ["My role", project.build]]) {
       const paragraph = document.createElement("p");
       const heading = document.createElement("strong");
-      heading.textContent = label;
-      paragraph.append(heading, document.createElement("br"), text);
+      translatedCopy(heading, label);
+      const body = document.createTextNode("");
+      translatedCopy(body, text);
+      paragraph.append(heading, document.createElement("br"), body);
       copy.append(paragraph);
     }
     if (project.link) {
@@ -226,6 +247,7 @@ dialog.addEventListener("click", (event) => {
 });
 dialog.addEventListener("close", () => {
   content.replaceChildren();
+  dialogTranslations.length = 0;
   opener?.focus();
 });
 
@@ -242,3 +264,4 @@ document.querySelectorAll("[data-cursor]").forEach((card) => {
   });
   card.addEventListener("pointerleave", () => card.classList.remove("is-tracking"));
 });
+
