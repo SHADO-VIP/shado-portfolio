@@ -51,6 +51,18 @@ const projects = {
     problem: "The U.S. midterm results need context about which offices were contested and what the vote means.",
     build: "I developed an Arabic script, produced the narration, and edited footage and graphics into a vertical report."
   },
+  googleYearInSearch: {
+    title: "What Arabs Searched for in 2026",
+    file: "./assets/google-year-in-search-2026.mp4",
+    poster: "./assets/google-year-in-search-2026.webp",
+    portrait: true
+  },
+  mattDamonWater: {
+    title: "Matt Damon in Abu Dhabi: A Mission Beyond Cinema",
+    file: "./assets/matt-damon-water.mp4",
+    poster: "./assets/matt-damon-water.webp",
+    portrait: true
+  },
   goldReport: {
     title: "Gold: Sell or Buy?",
     embed: "https://www.youtube-nocookie.com/embed/D_rtHOw5gS8",
