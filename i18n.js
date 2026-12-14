@@ -102,8 +102,8 @@
     "I’m a journalist and senior news editor with more than 11 years of experience in political and economic news, multimedia production, and digital publishing. My work spans breaking news and in-depth reporting, from research and verification to editing and publication across digital platforms.": "أنا صحافية ومحررة أخبار أولى، أمتلك خبرة تتجاوز ١١ عامًا في الأخبار السياسية والاقتصادية، وإنتاج الوسائط المتعددة، والنشر الرقمي. يمتد عملي من تغطية الأخبار العاجلة والتقارير المعمّقة إلى البحث والتحقق والتحرير والنشر عبر المنصات الرقمية.",
     "I also produce short video explainers, combining research, scripting, narration, and editing to make complex stories clear, engaging, and accessible.": "أنتج أيضًا تقارير فيديو تفسيرية قصيرة، أجمع فيها بين البحث وكتابة النص والتعليق الصوتي والمونتاج، لتقديم الموضوعات المعقّدة بأسلوب واضح وجذّاب وسهل الفهم.",
     "Alongside my editorial work, I develop AI-powered tools that support journalism and content production. My projects include a bilingual fact-checking app, an AI prompt generator, and Future Pressroom AI—a newsroom workflow that brings together news collection, classification, verification, and drafting, with human editorial review.": "وإلى جانب عملي التحريري، أطوّر أدوات بالذكاء الاصطناعي تدعم الصحافة وإنتاج المحتوى. تشمل مشاريعي تطبيقًا ثنائي اللغة للتحقق من المعلومات، ومولّدًا لأوامر الذكاء الاصطناعي، ومشروع «فيوتشر برسروم إيه آي» الذي يجمع مراحل جمع الأخبار وتصنيفها والتحقق منها وإعداد المسودات، مع مراجعة تحريرية بشرية.",
-    "Let’s turn creative ideas into impactful digital experiences": "لنحوّل الأفكار المبدعة إلى تجارب رقمية مؤثرة",
-    "and stories worth watching.": "وحكايات تستحق المشاهدة.",
+    "I welcome conversations about career opportunities": "يسعدني تواصلكم لبحث فرص العمل",
+    "and collaboration on media and digital projects.": "وآفاق التعاون في المشاريع الإعلامية والرقمية.",
     "LinkedIn ↗": "لينكدإن ↗",
     "GitHub ↗": "غيت هب ↗",
     "YouTube ↗": "يوتيوب ↗",
@@ -233,6 +233,7 @@
   document.querySelectorAll("a[href^='mailto:'], .tags").forEach(element => element.dir = "ltr");
   setLanguage(language, { persist: false, updateUrl: false });
 })();
+
 
 
 
