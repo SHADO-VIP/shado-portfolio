@@ -51,6 +51,12 @@ const projects = {
     problem: "The U.S. midterm results need context about which offices were contested and what the vote means.",
     build: "I developed an Arabic script, produced the narration, and edited footage and graphics into a vertical report."
   },
+  g20AiReport: {
+    title: "G20 Summit: A Warning on AI Risks",
+    file: "./assets/g20-ai-report.mp4",
+    poster: "./assets/g20-ai-report.webp",
+    portrait: true
+  },
   googleYearInSearch: {
     title: "What Arabs Searched for in 2026",
     file: "./assets/google-year-in-search-2026.mp4",
