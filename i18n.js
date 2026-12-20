@@ -2,6 +2,11 @@
   "use strict";
 
   const arabic = {
+    "2027: Will Robots Become Part of the Family?": "2027.. هل يصبح الروبوت فردًا من العائلة؟",
+    "Home robots · Arabic · December 2026": "الروبوتات المنزلية · بالعربية · ديسمبر 2026",
+    "From folding laundry to preparing breakfast, this report explores what home robots can do and what remote human assistance means for family privacy.": "من طيّ الملابس إلى إعداد الإفطار، يستعرض التقرير قدرات الروبوتات المنزلية وأثر التدخّل البشري عن بُعد على خصوصية العائلة.",
+    "Watch the report on home robots": "شاهد تقرير الروبوتات المنزلية",
+    "Illustration of a household robot serving breakfast to a family": "رسم توضيحي لروبوت منزلي يقدّم الإفطار لعائلة",
     "Could AI Have a Chernobyl Moment?": "هل يواجه الذكاء الاصطناعي لحظة تشيرنوبيل؟",
     "Editorial Quote Card Generator": "مولّد بطاقات الاقتباسات الصحفية",
     "Watch the report on AI and Chernobyl": "شاهد تقرير الذكاء الاصطناعي وتشيرنوبيل",

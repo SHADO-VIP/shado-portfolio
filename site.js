@@ -1,4 +1,10 @@
 const projects = {
+  homeRobots: {
+    title: "2027: Will Robots Become Part of the Family?",
+    file: "./assets/home-robots.mp4",
+    poster: "./assets/home-robots.webp",
+    portrait: true
+  },
   aiChernobyl: {
     title: "Could AI Have a Chernobyl Moment?",
     file: "./assets/ai-chernobyl.mp4",
