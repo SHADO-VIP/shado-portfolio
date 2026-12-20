@@ -1,4 +1,17 @@
 const projects = {
+  aiChernobyl: {
+    title: "Could AI Have a Chernobyl Moment?",
+    file: "./assets/ai-chernobyl.mp4",
+    poster: "./assets/ai-chernobyl.webp",
+    portrait: true
+  },
+  quoteCard: {
+    title: "Editorial Quote Card Generator",
+    file: "./assets/quote-card.mp4",
+    poster: "./assets/quote-card.webp",
+    watch: "https://youtu.be/d0KsnsxLgJY",
+    landscape: true
+  },
   flagDay: {
     title: "The Shot We Continue · UAE Flag Day",
     file: "./assets/flag-day.mp4",

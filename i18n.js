@@ -2,6 +2,16 @@
   "use strict";
 
   const arabic = {
+    "Could AI Have a Chernobyl Moment?": "هل يواجه الذكاء الاصطناعي لحظة تشيرنوبيل؟",
+    "Editorial Quote Card Generator": "مولّد بطاقات الاقتباسات الصحفية",
+    "Watch the report on AI and Chernobyl": "شاهد تقرير الذكاء الاصطناعي وتشيرنوبيل",
+    "A cinematic depiction of a nuclear reactor accident": "مشهد سينمائي يحاكي حادثًا في مفاعل نووي",
+    "AI safety \u00b7 Arabic \u00b7 December 2026": "سلامة الذكاء الاصطناعي · العربية · ديسمبر ٢٠٢٦",
+    "Why compare the risks of AI to Chernobyl? This report explores what could happen if researchers lose the ability to monitor how advanced models reason.": "لماذا تُقارَن مخاطر الذكاء الاصطناعي بكارثة تشيرنوبيل؟ يستكشف التقرير ما قد يحدث إذا فقد الباحثون القدرة على تتبّع طريقة استدلال النماذج المتقدمة.",
+    "Watch the quote card demo": "شاهد عرض مولّد بطاقات الاقتباسات",
+    "Two quote cards with a portrait and initials": "بطاقتا اقتباس، إحداهما بصورة والأخرى بالأحرف الأولى",
+    "Newsroom tools \u00b7 CS50P final project": "أدوات غرف الأخبار · المشروع النهائي لدورة CS50P",
+    "A Python tool that turns quotes into square cards for social media. It fits the text automatically and uses the speaker\u2019s initials when no photo is available.": "أداة طوّرتها بلغة بايثون لتحويل الاقتباسات إلى بطاقات مربعة للنشر على منصات التواصل. تضبط حجم النص تلقائيًا وتستخدم الأحرف الأولى من اسم المتحدث عند غياب صورته.",
     "SHADO Studio — AI, Journalism & Film": "شادو ستوديو — الصحافة والذكاء الاصطناعي والإنتاج المرئي",
     "SHADO Studio — AI products, newsroom tools, and visual journalism.": "شادو ستوديو — صحافة مرئية وتطبيقات ذكاء اصطناعي وأدوات لغرف الأخبار.",
     "Skip to content": "انتقل إلى المحتوى",
