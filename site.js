@@ -1,4 +1,52 @@
 const projects = {
+  world2027: {
+    title: "What Experts Expect in 2027",
+    file: "./assets/world-2027.mp4",
+    poster: "./assets/world-2027.webp",
+    portrait: true
+  },
+  cuba: {
+    title: "After Venezuela and Iran, Is Cuba Next?",
+    file: "./assets/cuba.mp4",
+    poster: "./assets/cuba.webp",
+    portrait: true
+  },
+  cashAi: {
+    title: "Why Keep Cash in the Age of AI?",
+    file: "./assets/cash-ai.mp4",
+    poster: "./assets/cash-ai.webp",
+    portrait: true
+  },
+  mersChina: {
+    title: "A Mysterious Virus in China?",
+    file: "./assets/mers-china.mp4",
+    poster: "./assets/mers-china.webp",
+    portrait: true
+  },
+  iranNvidia: {
+    title: "NVIDIA Chips in Iranian Drones?",
+    file: "./assets/iran-nvidia.mp4",
+    poster: "./assets/iran-nvidia.webp",
+    portrait: true
+  },
+  messiTevez: {
+    title: "Messi at Tévez’s Farewell",
+    file: "./assets/messi-tevez.mp4",
+    poster: "./assets/messi-tevez.webp",
+    portrait: true
+  },
+  aiWedding: {
+    title: "An AI Wedding",
+    file: "./assets/ai-wedding.mp4",
+    poster: "./assets/ai-wedding.webp",
+    portrait: true
+  },
+  epsteinFiles: {
+    title: "The Epstein Files: A New Chapter",
+    file: "./assets/epstein-files.mp4",
+    poster: "./assets/epstein-files.webp",
+    portrait: true
+  },
   homeRobots: {
     title: "2027: Will Robots Become Part of the Family?",
     file: "./assets/home-robots.mp4",
