@@ -62,7 +62,7 @@
     "Journalist · AI Developer · Video Producer": "صحافية · مطوّرة ذكاء اصطناعي · منتجة فيديو",
     "Ideas become": "من الأفكار إلى",
     "digital worlds.": "عوالم رقمية.",
-    "Drawing on my experience in journalism and news editing, I produce visual stories, from news reports and explainers to short films. I also turn my passion for technology and artificial intelligence into creative digital solutions and products.": "بخبرة في الصحافة وتحرير الأخبار، أنتج قصصًا مرئية، من التقارير الإخبارية والشروحات المبسّطة إلى الأفلام القصيرة. وأترجم شغفي بالتكنولوجيا والذكاء الاصطناعي إلى تطوير حلول ومنتجات رقمية إبداعية.",
+    "I am a journalist and media professional with 12 years of experience in journalism, news editing, and media content production. I produce news reports, visual stories, and short films, combining my editorial expertise and technical background to develop AI-powered digital solutions and products that support the evolution of media and content production.": "صحافية وإعلامية بخبرة تمتد إلى 12 عاماً في الصحافة وتحرير الأخبار وصناعة المحتوى الإعلامي. أُنتج التقارير الإخبارية والقصص المرئية والأفلام القصيرة، وأوظّف خبرتي الإعلامية وخلفيتي التقنية في تطوير حلول ومنتجات رقمية مدعومة بالذكاء الاصطناعي، بما يواكب تطوّر الإعلام وأساليب إنتاج المحتوى.",
     "Explore my work": "اكتشف أعمالي",
     "About me": "نبذة عني",
     "UAE Flag Day · Short film": "يوم العلم الإماراتي · فيلم قصير",
