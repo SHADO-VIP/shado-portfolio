@@ -81,7 +81,7 @@
     "Selected Journalism": "تقارير صحافية مختارة",
     "From my journalism archive": "من أرشيف أعمالي الصحافية",
     "Exclusive expert commentary and analysis.": "تصريحات خاصة وقراءات تحليلية لخبراء ومحللين.",
-    "North Korea": "كوريا الشمالية",
+    "North Korea and Russia": "كوريا الشمالية وروسيا",
     "27 July 2023": "27 يوليو 2023",
     "Shoigu and Li Hongzhong in Pyongyang for Victory Day or a new military alliance?": "شويغو وتشونغ في بيونغ يانغ.. احتفال بيوم النصر أم تحالف عسكري جديد؟",
     "Economy and energy": "الاقتصاد والطاقة",
