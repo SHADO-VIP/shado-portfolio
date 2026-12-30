@@ -227,3 +227,20 @@ html[dir="rtl"] dialog.portrait-dialog .dialog-inner h2{font-size:clamp(21px,3vw
 .press-read span{margin-inline-start:6px;color:#785423}
 .press-story:is(:hover,:focus-within) h3{color:#79521f}
 @media(max-width:720px){.press-grid{grid-template-columns:1fr}.press-story{gap:12px}}
+
+.press-intro{font:700 clamp(18px,2vw,24px)/1.6 var(--sans);margin-bottom:24px}
+.press-grid .press-story:last-child:nth-child(odd){grid-column:1/-1}
+.press-story:last-child p{max-width:78ch}
+.press-grid+.press-topic{margin-top:34px}
+.press-topic{border-top:1px solid #b4a58f}
+.press-topic summary{display:flex;align-items:center;gap:14px;cursor:pointer;padding:20px 0;font:700 clamp(19px,2vw,25px)/1.5 var(--sans);list-style:none}
+.press-topic summary::-webkit-details-marker{display:none}
+.press-topic small{font-size:15px;color:#785423;border:1px solid #b4a58f;padding:1px 10px;border-radius:20px}
+.press-topic summary::after{content:"+";margin-inline-start:auto;color:#785423}
+.press-topic[open] summary::after{content:"−"}
+.press-entry{position:relative;padding:20px 0;border-top:1px solid #ded6cb}
+.press-entry div{display:flex;gap:16px;font-size:.9rem;color:var(--muted)}
+.press-entry bdi,.press-entry span,.press-entry:is(:hover,:focus-within) h3{color:#785423}
+.press-entry h3{margin:7px 0;font:700 clamp(19px,2vw,24px)/1.55 var(--sans)}
+.press-entry p{color:var(--muted);line-height:1.7}
+.press-entry a::after{content:"";position:absolute;inset:0}
