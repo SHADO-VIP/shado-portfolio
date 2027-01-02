@@ -240,3 +240,6 @@ html[dir="rtl"] dialog.portrait-dialog .dialog-inner h2{font-size:clamp(21px,3vw
 .press-entry h3{margin:7px 0;font:700 clamp(19px,2vw,24px)/1.55 var(--sans)}
 .press-entry p{color:var(--muted);line-height:1.7}
 .press-entry a::after{content:"";position:absolute;inset:0}
+
+.media[data-video="iranLeaders"] img{object-fit:contain;object-position:center!important;background:#252426}
+.media[data-video="iranLeaders"]:hover img{transform:none}
