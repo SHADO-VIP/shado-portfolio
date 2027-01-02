@@ -241,5 +241,12 @@ html[dir="rtl"] dialog.portrait-dialog .dialog-inner h2{font-size:clamp(21px,3vw
 .press-entry p{color:var(--muted);line-height:1.7}
 .press-entry a::after{content:"";position:absolute;inset:0}
 
-.media[data-video="iranLeaders"] img{object-fit:contain;object-position:center!important;background:#252426}
+.media[data-video="iranLeaders"] img{object-fit:cover;object-position:50% 21%!important}
 .media[data-video="iranLeaders"]:hover img{transform:none}
+
+@media (min-width:721px){
+  .report-grid > .project:has([data-video="iranLeaders"]){grid-column:1;grid-row:1}
+  .report-grid > .project:has([data-video="iranWar"]){grid-column:2;grid-row:1}
+  html[dir="rtl"] .report-grid > .project:has([data-video="iranLeaders"]){grid-column:2}
+  html[dir="rtl"] .report-grid > .project:has([data-video="iranWar"]){grid-column:1}
+}
