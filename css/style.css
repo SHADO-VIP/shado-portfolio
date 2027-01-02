@@ -101,9 +101,6 @@ h1{font-size:clamp(57px,7.1vw,106px);margin:23px 0}
 .project-row .project-info{padding-top:0;margin-top:0;border:0}
 .fikra-media img{object-position:50% 32%}
 .report-grid{margin-top:0}
-@media(min-width:721px){
-  .report-grid > .project:has(> [data-video="iranWar"]) + .project:has(> [data-video="billionaires"]){order:-1}
-}
 .report-grid .project-info h3{font-size:clamp(32px,3.9vw,55px)}
 .report-grid .media img{object-position:50% 36%}
 .about{padding:clamp(65px,8vw,115px) 0}

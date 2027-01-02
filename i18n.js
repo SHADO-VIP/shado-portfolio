@@ -2,6 +2,10 @@
   "use strict";
 
   const arabic = {
+    "Iran’s Leadership Under Attack": "ليلة استهداف قادة إيران",
+    "Iran’s Leadership Under Attack: Who Was Killed and Who Survived?": "ليلة استهداف قادة إيران.. من قُتل ومن نجا؟",
+    "Watch Iran’s Leadership Under Attack: Who Was Killed and Who Survived?": "شاهد ليلة استهداف قادة إيران.. من قُتل ومن نجا؟",
+    "What was known about six Iranian leaders in the first hours after the strikes? The report examines the deaths of two nuclear negotiators and the uncertainty surrounding Mojtaba Khamenei and Ahmad Vahidi.": "ماذا عُرف عن مصير ست شخصيات إيرانية في الساعات الأولى بعد الضربات؟ يستعرض التقرير ما أُعلن عن مقتل اثنين من أبرز المفاوضين النوويين، والغموض الذي أحاط بمصير مجتبى خامنئي وأحمد وحيدي.",
     "The Iran Strikes": "الساعات الأولى لعودة حرب إيران",
     "Billionaire Bunkers": "ملاجئ المليارديرات",
     "The First Hours of Renewed War on Iran: The Reported Attempt on Khamenei’s Life and Trump’s Decision": "الساعات الأولى لعودة حرب إيران.. محاولة اغتيال المرشد وكواليس قرار ترامب",

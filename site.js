@@ -1,4 +1,10 @@
 const projects = {
+  iranLeaders: {
+    title: "Iran’s Leadership Under Attack",
+    file: "./assets/iran-leaders.mp4",
+    poster: "./assets/iran-leaders.webp",
+    portrait: true
+  },
   iranWar: {
     title: "The Iran Strikes",
     file: "./assets/iran-war.mp4",
