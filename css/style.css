@@ -250,3 +250,5 @@ html[dir="rtl"] dialog.portrait-dialog .dialog-inner h2{font-size:clamp(21px,3vw
   html[dir="rtl"] .report-grid > .project:has([data-video="iranLeaders"]){grid-column:2}
   html[dir="rtl"] .report-grid > .project:has([data-video="iranWar"]){grid-column:1}
 }
+
+#hero-title{font-size:clamp(32px,3.8vw,56px);line-height:1.15}
