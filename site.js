@@ -1,4 +1,16 @@
 const projects = {
+  iranWar: {
+    title: "The Iran Strikes",
+    file: "./assets/iran-war.mp4",
+    poster: "./assets/iran-war.webp",
+    portrait: true
+  },
+  billionaires: {
+    title: "Billionaire Bunkers",
+    file: "./assets/billionaires.mp4",
+    poster: "./assets/billionaires.webp",
+    portrait: true
+  },
   world2027: {
     title: "What Experts Expect in 2027",
     file: "./assets/world-2027.mp4",

@@ -2,6 +2,16 @@
   "use strict";
 
   const arabic = {
+    "The Iran Strikes": "الساعات الأولى لعودة حرب إيران",
+    "Billionaire Bunkers": "ملاجئ المليارديرات",
+    "The First Hours of Renewed War on Iran: The Reported Attempt on Khamenei’s Life and Trump’s Decision": "الساعات الأولى لعودة حرب إيران.. محاولة اغتيال المرشد وكواليس قرار ترامب",
+    "Middle East · Arabic · January 2027": "الشرق الأوسط · بالعربية · يناير 2027",
+    "What did the first US and Israeli strikes target? The report traces accounts of an attempt on Mojtaba Khamenei’s life and the hours leading up to Donald Trump’s decision to resume the strikes.": "ماذا استهدفت الضربات الأمريكية والإسرائيلية الأولى؟ يتتبّع التقرير ما نُشر عن محاولة اغتيال مجتبى خامنئي، ويستعرض كواليس قرار دونالد ترامب استئناف الضربات على إيران.",
+    "Watch The First Hours of Renewed War on Iran: The Reported Attempt on Khamenei’s Life and Trump’s Decision": "شاهد الساعات الأولى لعودة حرب إيران.. محاولة اغتيال المرشد وكواليس قرار ترامب",
+    "Why Are Billionaires Preparing for Doomsday? What Do They Know That We Don’t?": "لماذا يستعد مليارديرات العالم ليوم القيامة؟ ماذا يعرفون ولا نعرفه؟",
+    "Technology and society · Arabic · December 2026": "تكنولوجيا ومجتمع · بالعربية · ديسمبر 2026",
+    "From underground shelters to private water supplies, how are Silicon Valley billionaires preparing for a crisis? What happens if money loses its value?": "من الملاجئ تحت الأرض إلى مصادر المياه الخاصة، كيف يستعدّ مليارديرات وادي السيليكون للأزمات؟ وماذا يحدث إذا فقد المال قيمته؟",
+    "Watch Why Are Billionaires Preparing for Doomsday? What Do They Know That We Don’t?": "شاهد لماذا يستعد مليارديرات العالم ليوم القيامة؟ ماذا يعرفون ولا نعرفه؟",
     "World affairs · Arabic · December 2026": "شؤون دولية · بالعربية · ديسمبر 2026",
     "What Experts Expect in 2027": "توقعات الخبراء لعام 2027",
     "What could change in 2027? A look at forecasts for jobs, food prices and the climate, alongside the risks of widening conflicts.": "ماذا ينتظر العالم في 2027؟ قراءة في توقعات الخبراء لمستقبل الوظائف وأسعار الغذاء والمناخ، واحتمالات اتساع الصراعات.",
